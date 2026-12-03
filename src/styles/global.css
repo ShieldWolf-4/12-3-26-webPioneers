@@ -10,6 +10,12 @@
 	p {
 		margin-block: 1em;
 	}
+
+	h1 {
+		font-family: "Array", sans-serif;
+		color: orange;
+		font-size: 12rem;
+	}
 }
 
 /* Rich text from Keystatic bios (the profile page wraps it in .bio).
