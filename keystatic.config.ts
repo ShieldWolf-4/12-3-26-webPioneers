@@ -7,7 +7,7 @@ export default config({
 	storage: import.meta.env.DEV ? { kind: 'local' } : { kind: 'cloud' },
 	cloud: {
 		// TODO: replace with your Keystatic Cloud "team/project" slug
-		project: 'TEAM/PROJECT',
+		project: '121326-web-pioneers/12-3-26-webpioneers',
 	},
 
 	collections: {
