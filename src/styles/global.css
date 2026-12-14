@@ -13,7 +13,7 @@
 
 	h1 {
 		font-family: "Array", sans-serif;
-		color: #000;
+		color: oklch(15.3% 0.006 107.1);
 		font-size: 120px;
 		line-height: 1em;
 	}
@@ -40,6 +40,10 @@
 	.bio a {
 		@apply text-blue-600 underline;
 	}
+}
+
+body {
+	background-color: oklch(95.4% 0.038 75.164);
 }
 
 /* LEAVES START */

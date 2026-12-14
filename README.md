@@ -41,3 +41,13 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Credits
+
+### Fonts
+- [Array](https://fontshare.com/fonts/array)
+
+### Code
+The particle function has been adapted from user Aaron Griffin (https://codepen.io/uurrnn)
+
+- [Original CodePen Example](https://codepen.io/uurrnn/pen/WNLVdN)
